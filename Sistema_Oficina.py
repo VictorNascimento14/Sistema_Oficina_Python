@@ -184,7 +184,7 @@ def buscar_veiculo():
         return
 
     for v in veiculos:                                                     #faz a busca na lista de veiculos
-        if buscar in v["Cliente"].lower() or buscar in v["placa"].lower():
+        if buscar in v["cliente"].lower() or buscar in v["placa"].lower():
             encontrados.append(v)                                          #adiciona os dados encontrados na lista encontrados
     if encontrados:
             print(f"\n=== {len(encontrados)} resultado encontrado ===\n")  #mostra a quantidade de encontrados através do len
